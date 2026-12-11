@@ -1,270 +1,612 @@
-{
-  "pokemons": [
-    {
-      "id": 445, "name": "ガブリアス", "types": ["ドラゴン", "じめん"],
-      "stats": { "hp": 108, "atk": 130, "def": 95, "spa": 80, "spd": 85, "spe": 102 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["じしん", "げきりん", "スケイルショット(4回)", "アイアンヘッド"]
-    },
-    {
-      "id": 730, "name": "アシレーヌ", "types": ["みず", "フェアリー"],
-      "stats": { "hp": 80, "atk": 74, "def": 74, "spa": 126, "spd": 116, "spe": 60 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 2, "spa": 32, "spd": 0, "spe": 0 },
-      "moves": ["うたかたのアリア", "ムーンフォース", "アクアジェット", "サイコキネシス"]
-    },
-    {
-      "id": 450, "name": "カバルドン", "types": ["じめん"],
-      "stats": { "hp": 108, "atk": 112, "def": 118, "spa": 68, "spd": 72, "spe": 47 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 32, "spa": 0, "spd": 2, "spe": 0 },
-      "moves": ["じしん", "がんせきふうじ", "こおりのキバ"]
-    },
-    {
-      "id": 778, "name": "ミミッキュ", "types": ["ゴースト", "フェアリー"],
-      "stats": { "hp": 55, "atk": 90, "def": 80, "spa": 50, "spd": 105, "spe": 96 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["じゃれつく", "シャドークロー", "かげうち", "ドレインパンチ"]
-    },
-    {
-      "id": 1018, "name": "ブリジュラス", "types": ["はがね", "ドラゴン"],
-      "stats": { "hp": 90, "atk": 105, "def": 130, "spa": 125, "spd": 65, "spe": 85 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 2, "spa": 32, "spd": 0, "spe": 0 },
-      "moves": ["ラスターカノン", "りゅうせいぐん", "エレクトロビーム", "ボディプレス"]
-    },
-    {
-      "id": 448, "name": "メガルカリオZ", "types": ["かくとう", "はがね"],
-      "stats": { "hp": 70, "atk": 100, "def": 70, "spa": 164, "spd": 70, "spe": 151 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["きあいだま", "はどうだん", "てっていこうせん", "しんくうは"]
-    },
-    {
-      "id": 768, "name": "メガグソクムシャ", "types": ["むし", "みず"],
-      "stats": { "hp": 75, "atk": 150, "def": 175, "spa": 70, "spd": 120, "spe": 40 },
-      "defaultEv": { "hp": 32, "atk": 32, "def": 2, "spa": 0, "spd": 0, "spe": 0 },
-      "moves": ["であいがしら", "アクアブレイク", "アクアジェット", "はたきおとす(持ち物有)"]
-    },
-    {
-      "id": 6, "name": "メガリザードンY", "types": ["ほのお", "ひこう"],
-      "stats": { "hp": 78, "atk": 104, "def": 78, "spa": 159, "spd": 115, "spe": 100 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["オーバーヒート", "かえんほうしゃ", "ソーラービーム", "エアスラッシュ"]
-    },
-    {
-      "id": 902, "name": "イダイトウ♂", "types": ["みず", "ゴースト"],
-      "stats": { "hp": 120, "atk": 112, "def": 65, "spa": 80, "spd": 75, "spe": 78 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["おはかまいり(2体倒)", "ウェーブタックル", "アクアジェット", "サイコファング"]
-    },
-    {
-      "id": 373, "name": "メガボーマンダ", "types": ["ドラゴン", "ひこう"],
-      "stats": { "hp": 95, "atk": 145, "def": 130, "spa": 120, "spd": 90, "spe": 120 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["すてみタックル(スカイスキン)", "じしん", "げきりん", "りゅうせいぐん"]
-    },
-    {
-      "id": 908, "name": "マスカーニャ", "types": ["くさ", "あく"],
-      "stats": { "hp": 76, "atk": 110, "def": 70, "spa": 81, "spd": 70, "spe": 123 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["トリックフラワー", "はたきおとす(持ち物有)", "とんぼがえり", "じゃれつく"]
-    },
-    {
-      "id": 1000, "name": "サーフゴー", "types": ["はがね", "ゴースト"],
-      "stats": { "hp": 87, "atk": 60, "def": 95, "spa": 133, "spd": 91, "spe": 84 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["ゴールドラッシュ", "シャドーボール", "サイコショック", "マジカルシャイン"]
-    },
-    {
-      "id": 823, "name": "アーマーガア", "types": ["ひこう", "はがね"],
-      "stats": { "hp": 98, "atk": 87, "def": 105, "spa": 53, "spd": 85, "spe": 67 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 32, "spa": 0, "spd": 2, "spe": 0 },
-      "moves": ["ボディプレス", "アイアンヘッド", "ブレイブバード", "とんぼがえり"]
-    },
-    {
-      "id": 149, "name": "メガカイリュー", "types": ["ドラゴン", "ひこう"],
-      "stats": { "hp": 91, "atk": 124, "def": 115, "spa": 145, "spd": 125, "spe": 100 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["りゅうせいぐん", "エアスラッシュ", "かえんほうしゃ", "しんそく"]
-    },
-    {
-      "id": 998, "name": "セグレイブ", "types": ["ドラゴン", "こおり"],
-      "stats": { "hp": 115, "atk": 145, "def": 92, "spa": 75, "spd": 86, "spe": 87 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["きょけんとつげき", "つららばり(4回)", "こおりのつぶて", "じしん"]
-    },
-    {
-      "id": 376, "name": "メガメタグロス", "types": ["はがね", "エスパー"],
-      "stats": { "hp": 80, "atk": 145, "def": 150, "spa": 105, "spd": 110, "spe": 110 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["コメットパンチ", "しねんのずつき", "バレットパンチ", "じしん"]
-    },
-    {
-      "id": 812, "name": "ゴリランダー", "types": ["くさ"],
-      "stats": { "hp": 100, "atk": 125, "def": 90, "spa": 60, "spd": 70, "spe": 85 },
-      "defaultEv": { "hp": 32, "atk": 32, "def": 0, "spa": 0, "spd": 2, "spe": 0 },
-      "moves": ["ウッドハンマー", "グラススライダー", "はたきおとす(持ち物有)", "とんぼがえり"]
-    },
-    {
-      "id": 130, "name": "メガギャラドス", "types": ["みず", "あく"],
-      "stats": { "hp": 95, "atk": 155, "def": 109, "spa": 70, "spd": 130, "spe": 81 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["たきのぼり", "かみくだく", "じしん", "こおりのキバ"]
-    },
-    {
-      "id": 876, "name": "イエッサン♂", "types": ["エスパー", "ノーマル"],
-      "stats": { "hp": 60, "atk": 65, "def": 55, "spa": 105, "spd": 95, "spe": 95 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["ワイドフォース(PF)", "ハイパーボイス", "マジカルシャイン", "シャドーボール"]
-    },
-    {
-      "id": 970, "name": "キラフロル", "types": ["いわ", "どく"],
-      "stats": { "hp": 83, "atk": 55, "def": 90, "spa": 130, "spd": 81, "spe": 86 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["パワージェム", "ヘドロウェーブ", "だいちのちから", "マジカルシャイン"]
-    },
-    {
-      "id": 903, "name": "オオニューラ", "types": ["かくとう", "どく"],
-      "stats": { "hp": 80, "atk": 130, "def": 60, "spa": 40, "spd": 80, "spe": 120 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["フェイタルクロー", "インファイト", "じごくづき", "アクロバット(持ち物無)"]
-    },
-    {
-      "id": 727, "name": "ガオガエン", "types": ["ほのお", "あく"],
-      "stats": { "hp": 95, "atk": 115, "def": 90, "spa": 80, "spd": 90, "spe": 60 },
-      "defaultEv": { "hp": 32, "atk": 2, "def": 16, "spa": 0, "spd": 16, "spe": 0 },
-      "moves": ["フレアドライブ", "はたきおとす(持ち物有)", "とんぼがえり", "ねこだまし"]
-    },
-    {
-      "id": 983, "name": "ドドゲザン", "types": ["あく", "はがね"],
-      "stats": { "hp": 100, "atk": 135, "def": 120, "spa": 60, "spd": 85, "spe": 50 },
-      "defaultEv": { "hp": 32, "atk": 32, "def": 0, "spa": 0, "spd": 2, "spe": 0 },
-      "moves": ["ドゲザン", "アイアンヘッド", "ふいうち", "けたぐり(体重100)"]
-    },
-    {
-      "id": 26, "name": "メガライチュウY", "types": ["でんき"],
-      "stats": { "hp": 60, "atk": 100, "def": 55, "spa": 160, "spd": 80, "spe": 130 },
-      "defaultEv": { "hp": 2, "atk": 0, "def": 0, "spa": 32, "spd": 0, "spe": 32 },
-      "moves": ["でんじほう", "きあいだま", "くさむすび(体重100)", "ねこだまし"]
-    },
-    {
-      "id": 876, "name": "イエッサン♀", "types": ["エスパー", "ノーマル"],
-      "stats": { "hp": 70, "atk": 55, "def": 65, "spa": 95, "spd": 105, "spe": 85 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 32, "spa": 0, "spd": 2, "spe": 0 },
-      "moves": ["ワイドフォース(PF)", "マジカルシャイン", "サイコキネシス"]
-    },
-    {
-      "id": 547, "name": "エルフーン", "types": ["くさ", "フェアリー"],
-      "stats": { "hp": 60, "atk": 67, "def": 85, "spa": 77, "spd": 75, "spe": 116 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 0, "spa": 2, "spd": 0, "spe": 32 },
-      "moves": ["ムーンフォース", "エナジーボール", "とんぼがえり"]
-    },
-    {
-      "id": 279, "name": "ペリッパー", "types": ["みず", "ひこう"],
-      "stats": { "hp": 60, "atk": 50, "def": 100, "spa": 95, "spd": 70, "spe": 65 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 2, "spa": 32, "spd": 0, "spe": 0 },
-      "moves": ["ぼうふう", "ウェザーボール(雨)", "ハイドロポンプ", "とんぼがえり"]
-    },
-    {
-      "id": 398, "name": "メガムクホーク", "types": ["かくとう", "ひこう"],
-      "stats": { "hp": 85, "atk": 140, "def": 100, "spa": 60, "spd": 90, "spe": 110 },
-      "defaultEv": { "hp": 2, "atk": 32, "def": 0, "spa": 0, "spd": 0, "spe": 32 },
-      "moves": ["インファイト", "ダブルウイング(2回)", "ブレイブバード", "とんぼがえり"]
-    },
-    {
-      "id": 981, "name": "リキキリン", "types": ["ノーマル", "エスパー"],
-      "stats": { "hp": 120, "atk": 90, "def": 70, "spa": 110, "spd": 70, "spe": 60 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 16, "spa": 2, "spd": 16, "spe": 0 },
-      "moves": ["サイコキネシス", "ハイパーボイス", "マジカルシャイン", "10まんボルト"]
-    },
-    {
-      "id": 350, "name": "ミロカロス", "types": ["みず"],
-      "stats": { "hp": 95, "atk": 60, "def": 79, "spa": 100, "spd": 125, "spe": 81 },
-      "defaultEv": { "hp": 32, "atk": 0, "def": 32, "spa": 2, "spd": 0, "spe": 0 },
-      "moves": ["ねっとう", "れいとうビーム", "こごえるかぜ", "ドレインキッス"]
-    },
-    {
-      "id": 248, "name": "メガバンギラス", "types": ["いわ", "あく"],
-      "stats": { "hp": 100, "atk": 164, "def": 150, "spa": 95, "spd": 120, "spe": 71 },
-      "defaultEv": { "hp": 32, "atk": 32, "def": 0, "spa": 0, "spd": 2, "spe": 0 },
-      "moves": ["いわなだれ", "かみくだく", "はたきおとす(持ち物有)", "けたぐり(体重100)"]
-    }
-  ],
-  "moves": [
-    { "name": "じしん", "type": "じめん", "category": "物理", "power": 100 },
-    { "name": "げきりん", "type": "ドラゴン", "category": "物理", "power": 120 },
-    { "name": "スケイルショット(4回)", "type": "ドラゴン", "category": "物理", "power": 100 },
-    { "name": "アイアンヘッド", "type": "はがね", "category": "物理", "power": 80 },
-    { "name": "うたかたのアリア", "type": "みず", "category": "特殊", "power": 90 },
-    { "name": "ムーンフォース", "type": "フェアリー", "category": "特殊", "power": 95 },
-    { "name": "アクアジェット", "type": "みず", "category": "物理", "power": 40 },
-    { "name": "サイコキネシス", "type": "エスパー", "category": "特殊", "power": 90 },
-    { "name": "がんせきふうじ", "type": "いわ", "category": "物理", "power": 60 },
-    { "name": "こおりのキバ", "type": "こおり", "category": "物理", "power": 65 },
-    { "name": "じゃれつく", "type": "フェアリー", "category": "物理", "power": 90 },
-    { "name": "シャドークロー", "type": "ゴースト", "category": "物理", "power": 70 },
-    { "name": "かげうち", "type": "ゴースト", "category": "物理", "power": 40 },
-    { "name": "ドレインパンチ", "type": "かくとう", "category": "物理", "power": 75 },
-    { "name": "ラスターカノン", "type": "はがね", "category": "特殊", "power": 80 },
-    { "name": "りゅうせいぐん", "type": "ドラゴン", "category": "特殊", "power": 130 },
-    { "name": "エレクトロビーム", "type": "でんき", "category": "特殊", "power": 130 },
-    { "name": "ボディプレス", "type": "かくとう", "category": "物理", "power": 80 },
-    { "name": "きあいだま", "type": "かくとう", "category": "特殊", "power": 120 },
-    { "name": "はどうだん", "type": "かくとう", "category": "特殊", "power": 80 },
-    { "name": "てっていこうせん", "type": "はがね", "category": "特殊", "power": 140 },
-    { "name": "しんくうは", "type": "かくとう", "category": "特殊", "power": 40 },
-    { "name": "であいがしら", "type": "むし", "category": "物理", "power": 90 },
-    { "name": "アクアブレイク", "type": "みず", "category": "物理", "power": 85 },
-    { "name": "はたきおとす(持ち物有)", "type": "あく", "category": "物理", "power": 97 },
-    { "name": "オーバーヒート", "type": "ほのお", "category": "特殊", "power": 130 },
-    { "name": "かえんほうしゃ", "type": "ほのお", "category": "特殊", "power": 90 },
-    { "name": "ソーラービーム", "type": "くさ", "category": "特殊", "power": 120 },
-    { "name": "エアスラッシュ", "type": "ひこう", "category": "特殊", "power": 75 },
-    { "name": "おはかまいり(2体倒)", "type": "ゴースト", "category": "物理", "power": 150 },
-    { "name": "ウェーブタックル", "type": "みず", "category": "物理", "power": 120 },
-    { "name": "サイコファング", "type": "エスパー", "category": "物理", "power": 85 },
-    { "name": "すてみタックル(スカイスキン)", "type": "ひこう", "category": "物理", "power": 144 },
-    { "name": "トリックフラワー", "type": "くさ", "category": "物理", "power": 70 },
-    { "name": "とんぼがえり", "type": "むし", "category": "物理", "power": 70 },
-    { "name": "ゴールドラッシュ", "type": "はがね", "category": "特殊", "power": 120 },
-    { "name": "シャドーボール", "type": "ゴースト", "category": "特殊", "power": 80 },
-    { "name": "サイコショック", "type": "エスパー", "category": "特殊", "power": 80 },
-    { "name": "マジカルシャイン", "type": "フェアリー", "category": "特殊", "power": 80 },
-    { "name": "ブレイブバード", "type": "ひこう", "category": "物理", "power": 120 },
-    { "name": "しんそく", "type": "ノーマル", "category": "物理", "power": 80 },
-    { "name": "きょけんとつげき", "type": "ドラゴン", "category": "物理", "power": 120 },
-    { "name": "つららばり(4回)", "type": "こおり", "category": "物理", "power": 100 },
-    { "name": "こおりのつぶて", "type": "こおり", "category": "物理", "power": 40 },
-    { "name": "コメットパンチ", "type": "はがね", "category": "物理", "power": 90 },
-    { "name": "しねんのずつき", "type": "エスパー", "category": "物理", "power": 80 },
-    { "name": "バレットパンチ", "type": "はがね", "category": "物理", "power": 40 },
-    { "name": "ウッドハンマー", "type": "くさ", "category": "物理", "power": 120 },
-    { "name": "グラススライダー", "type": "くさ", "category": "物理", "power": 55 },
-    { "name": "たきのぼり", "type": "みず", "category": "物理", "power": 80 },
-    { "name": "かみくだく", "type": "あく", "category": "物理", "power": 80 },
-    { "name": "ワイドフォース(PF)", "type": "エスパー", "category": "特殊", "power": 120 },
-    { "name": "ハイパーボイス", "type": "ノーマル", "category": "特殊", "power": 90 },
-    { "name": "パワージェム", "type": "いわ", "category": "特殊", "power": 80 },
-    { "name": "ヘドロウェーブ", "type": "どく", "category": "特殊", "power": 95 },
-    { "name": "だいちのちから", "type": "じめん", "category": "特殊", "power": 90 },
-    { "name": "フェイタルクロー", "type": "どく", "category": "物理", "power": 80 },
-    { "name": "インファイト", "type": "かくとう", "category": "物理", "power": 120 },
-    { "name": "じごくづき", "type": "あく", "category": "物理", "power": 80 },
-    { "name": "アクロバット(持ち物無)", "type": "ひこう", "category": "物理", "power": 110 },
-    { "name": "フレアドライブ", "type": "ほのお", "category": "物理", "power": 120 },
-    { "name": "ねこだまし", "type": "ノーマル", "category": "物理", "power": 40 },
-    { "name": "ドゲザン", "type": "あく", "category": "物理", "power": 85 },
-    { "name": "ふいうち", "type": "あく", "category": "物理", "power": 70 },
-    { "name": "けたぐり(体重100)", "type": "かくとう", "category": "物理", "power": 100 },
-    { "name": "でんじほう", "type": "でんき", "category": "特殊", "power": 120 },
-    { "name": "くさむすび(体重100)", "type": "くさ", "category": "特殊", "power": 100 },
-    { "name": "エナジーボール", "type": "くさ", "category": "特殊", "power": 90 },
-    { "name": "ぼうふう", "type": "ひこう", "category": "特殊", "power": 110 },
-    { "name": "ウェザーボール(雨)", "type": "みず", "category": "特殊", "power": 100 },
-    { "name": "ハイドロポンプ", "type": "みず", "category": "特殊", "power": 110 },
-    { "name": "ダブルウイング(2回)", "type": "ひこう", "category": "物理", "power": 80 },
-    { "name": "10まんボルト", "type": "でんき", "category": "特殊", "power": 90 },
-    { "name": "ねっとう", "type": "みず", "category": "特殊", "power": 80 },
-    { "name": "れいとうビーム", "type": "こおり", "category": "特殊", "power": 90 },
-    { "name": "こごえるかぜ", "type": "こおり", "category": "特殊", "power": 55 },
-    { "name": "ドレインキッス", "type": "フェアリー", "category": "特殊", "power": 50 },
-    { "name": "いわなだれ", "type": "いわ", "category": "物理", "power": 75 }
-  ]
+let masterData = { pokemons: [], moves: [] };
+
+// 全18タイプ相性表
+const typeChart = {
+  "ノーマル": { "いわ": 0.5, "ゴースト": 0, "はがね": 0.5 },
+  "ほのお": { "ほのお": 0.5, "みず": 0.5, "くさ": 2, "こおり": 2, "むし": 2, "いわ": 0.5, "ドラゴン": 0.5, "はがね": 2 },
+  "みず": { "ほのお": 2, "みず": 0.5, "くさ": 0.5, "じめん": 2, "いわ": 2, "ドラゴン": 0.5 },
+  "でんき": { "みず": 2, "でんき": 0.5, "くさ": 0.5, "じめん": 0, "ひこう": 2, "ドラゴン": 0.5 },
+  "くさ": { "ほのお": 0.5, "みず": 2, "くさ": 0.5, "どく": 0.5, "じめん": 2, "ひこう": 0.5, "むし": 0.5, "いわ": 2, "ドラゴン": 0.5, "はがね": 0.5 },
+  "こおり": { "ほのお": 0.5, "みず": 0.5, "くさ": 2, "こおり": 0.5, "じめん": 2, "ひこう": 2, "ドラゴン": 2, "はがね": 0.5 },
+  "かくとう": { "ノーマル": 2, "こおり": 2, "どく": 0.5, "ひこう": 0.5, "エスパー": 0.5, "むし": 0.5, "いわ": 2, "ゴースト": 0, "あく": 2, "はがね": 2, "フェアリー": 0.5 },
+  "どく": { "くさ": 2, "どく": 0.5, "じめん": 0.5, "いわ": 0.5, "ゴースト": 0.5, "はがね": 0, "フェアリー": 2 },
+  "じめん": { "ほのお": 2, "でんき": 2, "くさ": 0.5, "どく": 2, "ひこう": 0, "むし": 0.5, "いわ": 2, "はがね": 2 },
+  "ひこう": { "でんき": 0.5, "くさ": 2, "かくとう": 2, "むし": 2, "いわ": 0.5, "はがね": 0.5 },
+  "エスパー": { "かくとう": 2, "どく": 2, "エスパー": 0.5, "あく": 0, "はがね": 0.5 },
+  "むし": { "ほのお": 0.5, "くさ": 2, "かくとう": 0.5, "どく": 0.5, "ひこう": 0.5, "エスパー": 2, "ゴースト": 0.5, "あく": 2, "はがね": 0.5, "フェアリー": 0.5 },
+  "いわ": { "ほのお": 2, "こおり": 2, "かくとう": 0.5, "じめん": 0.5, "ひこう": 2, "むし": 2, "はがね": 0.5 },
+  "ゴースト": { "ノーマル": 0, "エスパー": 2, "ゴースト": 2, "あく": 0.5 },
+  "ドラゴン": { "ドラゴン": 2, "はがね": 0.5, "フェアリー": 0 },
+  "あく": { "かくとう": 0.5, "エスパー": 2, "ゴースト": 2, "あく": 0.5, "フェアリー": 0.5 },
+  "はがね": { "ほのお": 0.5, "みず": 0.5, "でんき": 0.5, "こおり": 2, "いわ": 2, "はがね": 0.5, "フェアリー": 2 },
+  "フェアリー": { "ほのお": 0.5, "かくとう": 2, "どく": 0.5, "ドラゴン": 2, "あく": 2, "はがね": 0.5 }
+};
+
+function getTypeEffectiveness(moveType, defTypes) {
+  let mult = 1.0;
+  const chart = typeChart[moveType] || {};
+  defTypes.forEach(t => {
+    if (chart[t] !== undefined) mult *= chart[t];
+  });
+  return mult;
 }
+
+let matchStartTime = null;
+let timerInterval = null;
+let oppPartySlots = [null, null, null, null, null, null];
+let activeOppSlot = 0; 
+let atkState = { atk: 32, hp: 2, def: 0, nature: 0 };
+let defState = { atk: 0, hp: 2, def: 0, nature: 0 };
+
+// 対戦タイマー開始・リアルタイム更新
+function startMatchTimer() {
+  if (matchStartTime) return;
+  matchStartTime = Date.now();
+  timerInterval = setInterval(() => {
+    const sec = Math.floor((Date.now() - matchStartTime) / 1000);
+    const mm = String(Math.floor(sec / 60)).padStart(2, "0");
+    const ss = String(sec % 60).padStart(2, "0");
+    document.getElementById("timer-display").textContent = `対戦時間計測中: ${mm}:${ss}`;
+  }, 1000);
+}
+
+function resetMatchTimer() {
+  matchStartTime = null;
+  if (timerInterval) clearInterval(timerInterval);
+  timerInterval = null;
+  document.getElementById("timer-display").textContent = "待機中（相手入力で開始）";
+}
+
+// 初期読み込み
+document.addEventListener("DOMContentLoaded", async () => {
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn, .tab-content").forEach(el => el.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById(btn.dataset.target).classList.add("active");
+      if (btn.dataset.target === "record-tab") renderRecords();
+    });
+  });
+
+  const res = await fetch("./data/pokemon.json");
+  masterData = await res.json();
+  initSelectBoxes();
+  updateMoveDropdown();
+  applyDefaultEv("my");
+  applyDefaultEv("opp");
+  renderOppSlots();
+  bindEvents();
+  calculateDamage(id);
+});
+
+function initSelectBoxes() {
+  const mySel = document.getElementById("my-pokemon");
+  const oppSel = document.getElementById("opp-pokemon");
+
+  masterData.pokemons.forEach((p, idx) => {
+    mySel.add(new Option(p.name, idx));
+    oppSel.add(new Option(p.name, idx));
+  });
+  oppSel.selectedIndex = 1;
+
+  // マイ編成登録用の6枠セレクトボックス
+  const teamContainer = document.getElementById("team-member-selects");
+  teamContainer.innerHTML = "";
+  for (let i = 0; i < 6; i++) {
+    const sel = document.createElement("select");
+    sel.id = `team-member-${i}`;
+    masterData.pokemons.forEach((p, idx) => sel.add(new Option(p.name, idx)));
+    teamContainer.appendChild(sel);
+  }
+  updateMyTeamDropdown();
+}
+
+function updateMoveDropdown() {
+  const myP = masterData.pokemons[document.getElementById("my-pokemon").value];
+  const moveSel = document.getElementById("move-select");
+  moveSel.innerHTML = "";
+
+  const allowedMoveNames = myP.moves || masterData.moves.map(m => m.name);
+  allowedMoveNames.forEach(mName => {
+    const moveIdx = masterData.moves.findIndex(m => m.name === mName);
+    if (moveIdx !== -1) {
+      moveSel.add(new Option(mName, moveIdx));
+    }
+  });
+}
+
+function applyDefaultEv(side) {
+  const pIdx = document.getElementById(`${side}-pokemon`).value;
+  const p = masterData.pokemons[pIdx];
+  if (!p || !p.defaultEv) return;
+
+  const bestAtk = Math.max(p.defaultEv.atk, p.defaultEv.spa);
+  const bestDef = Math.max(p.defaultEv.def, p.defaultEv.spd);
+
+  if (side === "my") {
+    // 攻撃側として選んでも、防御側の初期耐久分（例: HP2）を差し引いた残りを計算
+    atkState = { atk: bestAtk, hp: p.defaultEv.hp, def: 0, nature: 1.0 };
+    syncStateToUI();
+  } else if (side === "opp") {
+    // 防御側として選んだ場合、攻撃側の初期攻撃分を差し引いて合計66以内に収める
+    let hp = p.defaultEv.hp;
+    let def = bestDef;
+    let atk = bestAtk;
+    if (atk + hp + def > 66) {
+      atk = Math.max(0, 66 - (hp + def));
+    }
+    defState = { atk, hp, def, nature: 1.0 };
+    syncStateToUI();
+  }
+}
+
+function syncStateToUI() {
+  document.getElementById("my-atk-ev").value = atkState.atk;
+  document.getElementById("my-nature").value = atkState.nature;
+
+  document.getElementById("opp-hp-ev").value = defState.hp;
+  document.getElementById("opp-def-ev").value = defState.def;
+  document.getElementById("opp-nature").value = defState.nature;
+}
+
+function bindEvents() {
+  const inputs = [
+    "my-pokemon", "my-atk-ev", "my-nature", "move-select",
+    "opp-pokemon", "opp-hp-ev", "opp-def-ev", "opp-nature",
+    "atk-rank", "def-rank", "my-item", "opp-item",
+    "is-terastal", "is-critical", "is-double"
+  ];
+  inputs.forEach(id => {
+    document.getElementById(id).addEventListener("input", () => {
+      if (id.startsWith("opp-") || id === "def-rank") {
+        startMatchTimer();
+      }
+      if (id === "my-pokemon") {
+        applyDefaultEv("my");
+        updateMoveDropdown();
+      }
+      if (id === "opp-pokemon") {
+        applyDefaultEv("opp");
+        assignToActiveSlot(document.getElementById("opp-pokemon").value);
+      }
+      calculateDamage();
+    });
+  });
+}
+
+// クイック努力値ボタン（0 or 32）
+function setEv(side, stat, val) {
+  if (side === "opp") startMatchTimer();
+  document.getElementById(`${side}-${stat}-ev`).value = val;
+  calculateDamage(`opp-${stat}-ev`); // どちらのボタンを押したか伝える
+}
+
+
+function calcStat(base, ev, natureRank, isHp) {
+  if (isHp) return base + 75 + ev;
+  const natureMult = natureRank === 1 ? 1.1 : natureRank === -1 ? 0.9 : 1.0;
+  return Math.floor((base + 20 + ev) * natureMult);
+}
+
+function getRankMult(rank) {
+  if (rank >= 0) return (2 + rank) / 2;
+  return 2 / (2 - rank);
+}
+
+function calculateDamage(changedId = "") {
+  const myP = masterData.pokemons[document.getElementById("my-pokemon").value];
+  const oppP = masterData.pokemons[document.getElementById("opp-pokemon").value];
+  const move = masterData.moves[document.getElementById("move-select").value];
+
+  let myAtkEv = Number(document.getElementById("my-atk-ev").value);
+  const myNature = Number(document.getElementById("my-nature").value);
+
+  let oppHpEv = Number(document.getElementById("opp-hp-ev").value);
+  let oppDefEv = Number(document.getElementById("opp-def-ev").value);
+  const oppNature = Number(document.getElementById("opp-nature").value);
+
+  // 【攻撃側の66上限チェック】
+  const maxMyAtk = Math.max(0, 66 - (atkState.hp + atkState.def));
+  if (myAtkEv > maxMyAtk) {
+    myAtkEv = maxMyAtk;
+    document.getElementById("my-atk-ev").value = myAtkEv;
+  }
+  atkState.atk = myAtkEv;
+  atkState.nature = myNature;
+
+  // 【防御側の66上限チェック】動かした方のスライダーを優先してもう片方を調整！
+  const maxOppTotalDef = Math.max(0, 66 - defState.atk);
+  if (oppHpEv + oppDefEv > maxOppTotalDef) {
+    if (changedId === "opp-def-ev") {
+      // 防御を動かしたときは、HPを削って防御を優先する
+      oppHpEv = Math.max(0, maxOppTotalDef - oppDefEv);
+      document.getElementById("opp-hp-ev").value = oppHpEv;
+    } else {
+      // HPを動かしたときは、防御を削ってHPを優先する
+      oppDefEv = Math.max(0, maxOppTotalDef - oppHpEv);
+      document.getElementById("opp-def-ev").value = oppDefEv;
+    }
+  }
+  defState.hp = oppHpEv;
+  defState.def = oppDefEv;
+  defState.nature = oppNature;
+
+  // 攻撃側・防御側それぞれの「残り使える努力値」を表示
+  const myRemEv = Math.max(0, 66 - (atkState.atk + atkState.hp + atkState.def));
+  const remEl = document.getElementById("my-rem-ev");
+  remEl.textContent = myRemEv;
+  remEl.style.color = myRemEv === 0 ? "#dc2626" : "inherit";
+
+  const oppRemEv = Math.max(0, 66 - (defState.atk + defState.hp + defState.def));
+  const oppRemEl = document.getElementById("opp-rem-ev");
+  oppRemEl.textContent = oppRemEv;
+  oppRemEl.style.color = oppRemEv === 0 ? "#dc2626" : "inherit";
+
+  document.getElementById("my-atk-ev-val").textContent = myAtkEv;
+  document.getElementById("opp-hp-ev-val").textContent = oppHpEv;
+  document.getElementById("opp-def-ev-val").textContent = oppDefEv;
+  document.getElementById("move-power").textContent = move.power;
+  document.getElementById("move-cat").textContent = move.category;
+  document.getElementById("move-type").textContent = move.type;
+
+  const isPhys = move.category === "物理";
+  let atkStat = calcStat(isPhys ? myP.stats.atk : myP.stats.spa, myAtkEv, myNature, false);
+  let defStat = calcStat(isPhys ? oppP.stats.def : oppP.stats.spd, oppDefEv, oppNature, false);
+  const hpStat = calcStat(oppP.stats.hp, oppHpEv, 1.0, true);
+
+  document.getElementById("my-atk-stat").textContent = atkStat;
+  document.getElementById("opp-hp-stat").textContent = hpStat;
+  document.getElementById("opp-def-stat").textContent = defStat;
+
+  const atkRank = Number(document.getElementById("atk-rank").value);
+  const defRank = Number(document.getElementById("def-rank").value);
+  const isCrit = document.getElementById("is-critical").checked;
+
+  const effAtkRank = (isCrit && atkRank < 0) ? 0 : atkRank;
+  const effDefRank = (isCrit && defRank > 0) ? 0 : defRank;
+
+  atkStat = Math.floor(atkStat * getRankMult(effAtkRank));
+  defStat = Math.floor(defStat * getRankMult(effDefRank));
+
+  atkStat = Math.floor(atkStat * Number(document.getElementById("my-item").value));
+  defStat = Math.floor(defStat * Number(document.getElementById("opp-item").value));
+
+  let baseDmg = Math.floor(Math.floor(22 * move.power * atkStat / defStat) / 50) + 2;
+
+  // ダブル範囲技補正（0.75倍）
+  if (document.getElementById("is-double").checked) {
+    baseDmg = Math.floor(baseDmg * 0.75);
+  }
+
+  // 急所（1.5倍）
+  if (isCrit) {
+    baseDmg = Math.floor(baseDmg * 1.5);
+  }
+
+  // タイプ一致・テラスタル補正
+  const isTera = document.getElementById("is-terastal").checked;
+  const isStab = myP.types.includes(move.type);
+  const stabBadge = document.getElementById("stab-badge");
+
+  if (isStab) {
+    const mult = isTera ? 2.0 : 1.5;
+    baseDmg = Math.floor(baseDmg * mult);
+    stabBadge.textContent = `タイプ一致 ${mult}倍`;
+    stabBadge.classList.add("stab-active");
+  } else if (isTera) {
+    baseDmg = Math.floor(baseDmg * 1.5);
+    stabBadge.textContent = "テラスタル一致 1.5倍";
+    stabBadge.classList.add("stab-active");
+  } else {
+    stabBadge.textContent = "タイプ不一致 1.0倍";
+    stabBadge.classList.remove("stab-active");
+  }
+
+  // タイプ相性補正
+  const eff = getTypeEffectiveness(move.type, oppP.types);
+  baseDmg = Math.floor(baseDmg * eff);
+  const effEl = document.getElementById("type-eff");
+  effEl.textContent = `${eff}倍`;
+  effEl.style.color = eff > 1 ? "#dc2626" : eff < 1 ? "#2563eb" : "#333";
+
+  // 乱数16段階
+  const minDmg = Math.floor(baseDmg * 0.85);
+  const maxDmg = baseDmg;
+  const minPct = ((minDmg / hpStat) * 100).toFixed(1);
+  const maxPct = ((maxDmg / hpStat) * 100).toFixed(1);
+
+  document.getElementById("dmg-range").textContent = `${minDmg} ～ ${maxDmg}`;
+  document.getElementById("dmg-percent").textContent = `${minPct}% ～ ${maxPct}%`;
+
+  const koEl = document.getElementById("ko-text");
+  if (minDmg >= hpStat) koEl.textContent = "【 確定1発 (100%) 】";
+  else if (maxDmg >= hpStat) koEl.textContent = "【 乱数1発 】";
+  else if (minDmg * 2 >= hpStat) koEl.textContent = "【 確定2発 】";
+  else koEl.textContent = "【 確定3発以上 】";
+
+  const remPct = Math.max(0, 100 - maxPct);
+  const remInt = Math.round(remPct);
+  document.getElementById("rem-hp-text").textContent = `${remInt}%`;
+  const bar = document.getElementById("hp-bar");
+  bar.style.width = `${remPct}%`;
+  bar.style.background = remPct > 50 ? "#22c55e" : remPct > 20 ? "#eab308" : "#ef4444";
+}
+
+// 指定したポケモンを現在の選択枠に登録する（重複禁止）
+function assignToActiveSlot(pIdx) {
+  if (pIdx === "" || isNaN(pIdx)) return;
+  pIdx = Number(pIdx);
+
+  const existingIdx = oppPartySlots.indexOf(pIdx);
+  if (existingIdx !== -1 && existingIdx !== activeOppSlot) {
+    activeOppSlot = existingIdx;
+    renderOppSlots();
+    return;
+  }
+
+  oppPartySlots[activeOppSlot] = pIdx;
+  renderOppSlots();
+}
+
+// 相手6体スロットの描画
+function renderOppSlots() {
+  const container = document.getElementById("opp-slots");
+  container.innerHTML = oppPartySlots.map((pIdx, slotIdx) => {
+    const isActive = slotIdx === activeOppSlot ? "active-slot" : "";
+    if (pIdx === null) {
+      return `<button type="button" class="slot-btn ${isActive}" onclick="selectOppSlot(${slotIdx})">${slotIdx + 1}. 未登録</button>`;
+    }
+    const pName = masterData.pokemons[pIdx].name;
+    return `<button type="button" class="slot-btn filled ${isActive}" onclick="selectOppSlot(${slotIdx})">${slotIdx + 1}. ${pName}</button>`;
+  }).join("");
+}
+
+// 「＋ 今の相手を空き枠へ」ボタン
+function registerOppSlot() {
+  startMatchTimer();
+  const currentOppIdx = Number(document.getElementById("opp-pokemon").value);
+
+  if (oppPartySlots.includes(currentOppIdx)) {
+    alert("そのポケモンはすでに登録されています！");
+    return;
+  }
+
+  const emptyIdx = oppPartySlots.indexOf(null);
+  if (emptyIdx === -1) {
+    alert("6体すべて登録済みです！変更したい枠をクリックしてから相手ポケモンを選んでください。");
+    return;
+  }
+  oppPartySlots[emptyIdx] = currentOppIdx;
+  activeOppSlot = emptyIdx;
+  renderOppSlots();
+}
+
+// スロットをクリックしたときの動作
+function selectOppSlot(slotIdx) {
+  startMatchTimer();
+  activeOppSlot = slotIdx;
+  const pIdx = oppPartySlots[slotIdx];
+
+  if (pIdx !== null) {
+    document.getElementById("opp-pokemon-search").value = "";
+    filterPokemonList("opp", false);
+    document.getElementById("opp-pokemon").value = pIdx;
+    applyDefaultEv("opp");
+    calculateDamage();
+  }
+  renderOppSlots();
+}
+
+// 全消去ボタン
+function clearOppSlots() {
+  oppPartySlots = [null, null, null, null, null, null];
+  activeOppSlot = 0;
+  renderOppSlots();
+}
+
+
+// 攻守入れ替え（ポケモンも努力値配分もそのまま入れ替える）
+function swapSides() {
+  const mySel = document.getElementById("my-pokemon");
+  const oppSel = document.getElementById("opp-pokemon");
+
+  // 先に入れ替え後のポケモン番号を記憶しておく
+  const nextMyVal = oppSel.value;
+  const nextOppVal = mySel.value;
+
+  // 検索欄をクリアして全リストに戻す
+  document.getElementById("my-pokemon-search").value = "";
+  document.getElementById("opp-pokemon-search").value = "";
+  filterPokemonList("my", false);
+  filterPokemonList("opp", false);
+
+  // 記憶しておいたポケモン番号をセット
+  mySel.value = nextMyVal;
+  oppSel.value = nextOppVal;
+
+  // 努力値状態も入れ替え
+  const tempState = { ...atkState };
+  atkState = { ...defState };
+  defState = tempState;
+
+  syncStateToUI();
+  updateMoveDropdown();
+  calculateDamage();
+}
+
+
+function updateMyTeamDropdown() {
+  const teams = JSON.parse(localStorage.getItem("pokemon_champions_teams") || "[]");
+  const sel = document.getElementById("my-team-select");
+  sel.innerHTML = `<option value="">-- フリー選択（全ポケモン） --</option>`;
+  teams.forEach((t, idx) => {
+    sel.add(new Option(t.name, idx));
+  });
+}
+
+function onSelectMyTeam() {
+  const teamIdx = document.getElementById("my-team-select").value;
+  const mySel = document.getElementById("my-pokemon");
+  mySel.innerHTML = "";
+
+  if (teamIdx === "") {
+    masterData.pokemons.forEach((p, idx) => mySel.add(new Option(p.name, idx)));
+  } else {
+    const teams = JSON.parse(localStorage.getItem("pokemon_champions_teams") || "[]");
+    const team = teams[teamIdx];
+    team.members.forEach(pIdx => {
+      mySel.add(new Option(masterData.pokemons[pIdx].name, pIdx));
+    });
+  }
+  applyDefaultEv("my");
+  updateMoveDropdown();
+  calculateDamage();
+}
+
+function saveMyTeam() {
+  const name = document.getElementById("new-team-name").value.trim();
+  if (!name) {
+    alert("編成名を入力してください！");
+    return;
+  }
+  const members = [];
+  for (let i = 0; i < 6; i++) {
+    members.push(Number(document.getElementById(`team-member-${i}`).value));
+  }
+  const teams = JSON.parse(localStorage.getItem("pokemon_champions_teams") || "[]");
+  teams.push({ name, members });
+  localStorage.setItem("pokemon_champions_teams", JSON.stringify(teams));
+
+  document.getElementById("new-team-name").value = "";
+  updateMyTeamDropdown();
+  renderRecords();
+  alert(`編成「${name}」を保存しました！`);
+}
+
+function deleteMyTeam(idx) {
+  const teams = JSON.parse(localStorage.getItem("pokemon_champions_teams") || "[]");
+  teams.splice(idx, 1);
+  localStorage.setItem("pokemon_champions_teams", JSON.stringify(teams));
+  updateMyTeamDropdown();
+  renderRecords();
+}
+
+function recordMatch(result) {
+  const elapsedSec = matchStartTime ? Math.floor((Date.now() - matchStartTime) / 1000) : 0;
+  const affinity = document.querySelector('input[name="affinity"]:checked').value;
+  const myName = masterData.pokemons[document.getElementById("my-pokemon").value].name;
+  const oppName = masterData.pokemons[document.getElementById("opp-pokemon").value].name;
+
+  const teamSel = document.getElementById("my-team-select");
+  const teamName = teamSel.value === "" ? "フリー構築" : teamSel.options[teamSel.selectedIndex].text;
+  const oppTeamNames = oppPartySlots.filter(idx => idx !== null).map(idx => masterData.pokemons[idx].name);
+
+  const records = JSON.parse(localStorage.getItem("pokemon_champions_records") || "[]");
+  records.unshift({
+    date: new Date().toLocaleString("ja-JP"),
+    result,
+    teamName,
+    myName,
+    oppName,
+    oppTeam: oppTeamNames,
+    affinity,
+    durationSec: elapsedSec
+  });
+  localStorage.setItem("pokemon_champions_records", JSON.stringify(records));
+
+  alert(`戦績を記録しました！（編成: ${teamName} / 時間: ${elapsedSec}秒）\n画面をリセットします。`);
+
+  resetMatchTimer();
+  oppPartySlots = [null, null, null, null, null, null];
+  activeOppSlot = 0;
+  renderOppSlots();
+  document.getElementById("opp-pokemon-search").value = "";
+  filterPokemonList("opp", false);
+  applyDefaultEv("opp");
+  calculateDamage();
+}
+
+function renderRecords() {
+  const records = JSON.parse(localStorage.getItem("pokemon_champions_records") || "[]");
+  const wins = records.filter(r => r.result === "win").length;
+  const loses = records.filter(r => r.result === "lose").length;
+  const draws = records.filter(r => r.result === "draw").length;
+  const rate = (wins + loses) > 0 ? ((wins / (wins + loses)) * 100).toFixed(1) : 0;
+  const avgSec = records.length > 0 ? Math.round(records.reduce((sum, r) => sum + (r.durationSec || 0), 0) / records.length) : 0;
+
+  document.getElementById("summary-text").textContent =
+    `総対戦数: ${records.length}戦 | ${wins}勝 ${loses}敗 ${draws}分 (勝率: ${rate}%) | 平均試合時間: ${avgSec}秒`;
+
+  const teamMap = {};
+  records.forEach(r => {
+    const t = r.teamName || "フリー構築";
+    if (!teamMap[t]) teamMap[t] = { win: 0, lose: 0, draw: 0 };
+    teamMap[t][r.result]++;
+  });
+
+  const statsEl = document.getElementById("team-stats-list");
+  statsEl.innerHTML = Object.entries(teamMap).map(([name, st]) => {
+    const tRate = (st.win + st.lose) > 0 ? ((st.win / (st.win + st.lose)) * 100).toFixed(1) : 0;
+    return `<div class="team-stat-badge"><strong>${name}</strong>: ${tRate}% (${st.win}勝${st.lose}敗)</div>`;
+  }).join("");
+
+  const teams = JSON.parse(localStorage.getItem("pokemon_champions_teams") || "[]");
+  document.getElementById("saved-teams-list").innerHTML = teams.map((t, idx) => {
+    const memberNames = t.members.map(mIdx => masterData.pokemons[mIdx]?.name || "").join(" / ");
+    return `<div class="saved-team-item"> <span><strong>${t.name}</strong>（${memberNames}）</span> <button type="button" class="del-btn" onclick="deleteMyTeam(${idx})">削除</button> </div>`;
+  }).join("");
+
+  const listEl = document.getElementById("history-list");
+  listEl.innerHTML = records.map(r => `<div style="border-bottom:1px solid #eee; padding:8px 0; font-size:0.9rem;"> <strong>[${r.result.toUpperCase()}]</strong> ${r.date} | 編成: <strong>${r.teamName || "フリー"}</strong> | 相性:${r.affinity} | 時間:${r.durationSec}秒<br> <span style="color:#64748b;">相手構築: ${r.oppTeam && r.oppTeam.length ? r.oppTeam.join(", ") : r.oppName}</span> </div>`).join("");
+}
+
+// ひらがなをカタカナに自動変換する関数（「がぶ」→「ガブ」で検索できるようにする）
+function hiraToKana(str) {
+  return str.replace(/[\u3041-\u3096]/g, ch =>
+    String.fromCharCode(ch.charCodeAt(0) + 0x60)
+  );
+}
+
+// 文字入力による類似ヒット絞り込み処理
+// 文字入力による類似ヒット絞り込み処理（autoSelect: 入力時は自動で1番上を選択）
+function filterPokemonList(side, autoSelect = true) {
+  const inputVal = document.getElementById(`${side}-pokemon-search`).value.trim();
+  const keyword = hiraToKana(inputVal).toLowerCase();
+  const sel = document.getElementById(`${side}-pokemon`);
+
+  let sourceIndices = masterData.pokemons.map((_, idx) => idx);
+  if (side === "my") {
+    const teamIdx = document.getElementById("my-team-select").value;
+    if (teamIdx !== "") {
+      const teams = JSON.parse(localStorage.getItem("pokemon_champions_teams") || "[]");
+      sourceIndices = teams[teamIdx].members;
+    }
+  }
+
+  const matchedIndices = sourceIndices.filter(idx => {
+    const pName = hiraToKana(masterData.pokemons[idx].name).toLowerCase();
+    return pName.includes(keyword);
+  });
+
+  sel.innerHTML = "";
+  if (matchedIndices.length === 0) {
+    sel.add(new Option("一致するポケモンがいません", ""));
+    return;
+  }
+
+  matchedIndices.forEach(idx => {
+    sel.add(new Option(masterData.pokemons[idx].name, idx));
+  });
+
+  // 検索文字を打っているときだけ一番上の候補を自動選択する
+  if (autoSelect) {
+    if (side === "opp") {
+      startMatchTimer();
+      assignToActiveSlot(sel.value);
+    }
+    applyDefaultEv(side);
+    if (side === "my") updateMoveDropdown();
+    calculateDamage();
+  }
+}
+
