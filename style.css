@@ -1,5 +1,5 @@
 * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
-body { background: #f4f6f9; color: #333; }
+body { background: #f1f5f9; color: #1e293b; }
 
 header { background: #1e293b; color: #fff; padding: 10px 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
 header h1 { font-size: 1.1rem; }
@@ -9,77 +9,109 @@ header h1 { font-size: 1.1rem; }
 .tab-btn { padding: 6px 14px; border: none; border-radius: 4px; cursor: pointer; background: #475569; color: #fff; font-weight: bold; }
 .tab-btn.active { background: #3b82f6; }
 
-.tab-content { display: none; padding: 12px; max-width: 1200px; margin: 0 auto; }
+.tab-content { display: none; padding: 12px; max-width: 1000px; margin: 0 auto; }
 .tab-content.active { display: block; }
 
-/* PC画面：3列構成 */
-.calc-grid { display: grid; grid-template-columns: 1fr 1.2fr 1fr; gap: 12px; }
 .panel { background: #fff; padding: 14px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 12px; }
-h2 { font-size: 1rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 10px; }
+.panel-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 10px; }
+h2 { font-size: 1rem; color: #0f172a; }
+.panel > h2 { border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 10px; }
 
-.form-group, .stat-row { margin-bottom: 12px; }
-select { width: 100%; padding: 8px; font-size: 1rem; border: 1px solid #cbd5e1; border-radius: 4px; margin-top: 4px; }
+.form-group, .stat-row { margin-bottom: 10px; }
+select, .text-input { width: 100%; padding: 8px; font-size: 0.95rem; border: 1px solid #cbd5e1; border-radius: 4px; margin-top: 4px; background: #fff; }
 
+/* 1. パーティ連携エリア */
+.party-row { display: grid; grid-template-columns: 1fr 2fr; gap: 14px; align-items: start; }
+.opp-team-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; font-size: 0.9rem; }
+.small-btn { padding: 4px 10px; background: #10b981; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; font-size: 0.85rem; }
+.slot-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.slot-btn { padding: 7px 4px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; cursor: pointer; font-size: 0.8rem; font-weight: bold; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.slot-btn.filled { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+
+/* 2. 攻撃側・防御側 2列エリア */
+.two-col-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rem-ev-badge { font-size: 0.85rem; background: #f1f5f9; padding: 2px 8px; border-radius: 4px; }
+.swap-btn-mini { padding: 4px 10px; background: #6366f1; color: #fff; border: none; border-radius: 4px; font-size: 0.85rem; font-weight: bold; cursor: pointer; }
 .slider-box { display: flex; align-items: center; gap: 6px; margin: 4px 0; }
-input[type="range"] { flex: 1; height: 24px; }
+input[type="range"] { flex: 1; height: 22px; }
 .quick-btn { padding: 4px 10px; background: #e2e8f0; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; }
 
-/* 計算結果・HPバー */
-.sticky-result { background: #f8fafc; border: 2px solid #3b82f6; padding: 10px; border-radius: 6px; margin-bottom: 12px; }
-.result-numbers { font-size: 1.1rem; margin-bottom: 4px; }
-.ko-badge { font-weight: bold; color: #dc2626; margin-bottom: 6px; }
-.hp-bar-bg { width: 100%; height: 12px; background: #e2e8f0; border-radius: 6px; overflow: hidden; }
+/* 3. わざ・補正エリア */
+.move-top-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 10px; }
+.move-select-wrap { flex: 1; min-width: 220px; }
+.move-badges { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 4px; }
+.info-badge { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 10px; border-radius: 4px; font-size: 0.9rem; }
+.info-badge.stab-active { background: #dbeafe; border-color: #3b82f6; color: #1d4ed8; font-weight: bold; }
+.condition-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 0.85rem; margin-bottom: 10px; }
+.check-row { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem; font-weight: bold; }
+
+/* 4. 計算結果・試合終了エリア */
+.result-panel { border: 2px solid #3b82f6; }
+.timer-badge { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; padding: 3px 10px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; }
+.result-main-box { background: #f8fafc; padding: 12px; border-radius: 6px; margin-bottom: 12px; }
+.result-text-line { font-size: 1.05rem; margin-bottom: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.big-num { font-size: 1.35rem; color: #0f172a; }
+.ko-badge { font-weight: bold; color: #dc2626; font-size: 1.1rem; }
+.hp-bar-wrap { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; }
+.hp-bar-bg { flex: 1; height: 14px; background: #e2e8f0; border-radius: 7px; overflow: hidden; }
 .hp-bar-fill { height: 100%; width: 100%; background: #22c55e; transition: width 0.2s, background 0.2s; }
 
-/* 勝敗ボタン */
-.finish-box { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-.affinity-group { margin: 8px 0; display: flex; gap: 12px; }
-.result-btns { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
-.result-btns button { padding: 10px; border: none; border-radius: 6px; color: #fff; font-weight: bold; font-size: 1rem; cursor: pointer; }
+.finish-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid #e2e8f0; padding-top: 10px; }
+.affinity-group { display: flex; align-items: center; gap: 10px; font-size: 0.95rem; }
+.result-btns { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.finish-label { font-size: 0.9rem; font-weight: bold; }
+.result-btns button { padding: 8px 18px; border: none; border-radius: 6px; color: #fff; font-weight: bold; font-size: 0.95rem; cursor: pointer; }
 .win-btn { background: #ef4444; }
 .lose-btn { background: #3b82f6; }
 .draw-btn { background: #64748b; }
 
-/* スマホ画面（768px以下）：相手入力をメインに、結果を上部追従 */
-@media (max-width: 768px) {
-  .calc-grid { display: flex; flex-direction: column; }
-  .my-panel { order: 1; padding: 10px; }
-  .center-panel { order: 2; }
-  .opp-panel { order: 3; border: 2px solid #f59e0b; } /* 相手エリアを強調 */
-  .sticky-result { position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
-}
-
-/* 相手パーティ仮登録バー */
-.party-bar { padding: 10px 14px; }
-.party-bar-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 0.9rem; }
-.small-btn { padding: 4px 10px; background: #10b981; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
-.slot-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
-.slot-btn { padding: 8px 4px; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: bold; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.slot-btn.filled { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
-.slot-btn:hover { background: #e2e8f0; }
-
-/* 攻守入れ替えボタン */
-.swap-btn { width: 100%; margin-top: 10px; padding: 8px; background: #6366f1; color: #fff; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; }
-.swap-btn:hover { background: #4f46e5; }
-
-/* スマホでは6枠を3列×2段にして押しやすく */
-@media (max-width: 768px) {
-  .slot-grid { grid-template-columns: repeat(3, 1fr); }
-}
-
-/* マイ編成登録・勝率カード */
-.text-input { width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 4px; margin-top: 4px; font-size: 1rem; }
+/* 戦績タブ用 */
 .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .team-stats-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .team-stat-badge { background: #eff6ff; border: 1px solid #bfdbfe; padding: 6px 10px; border-radius: 6px; font-size: 0.85rem; }
 .saved-team-item { display: flex; justify-content: space-between; align-items: center; padding: 8px; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
 .del-btn { background: #ef4444; color: #fff; border: none; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-size: 0.8rem; }
 
+/* スマホ対応（768px以下）：相手入力メイン＆結果上部追従 */
 @media (max-width: 768px) {
+  .party-row, .two-col-grid { display: flex; flex-direction: column; }
+  .def-panel { order: -1; border: 2px solid #f59e0b; } /* スマホでは相手側を上に配置 */
+  .slot-grid { grid-template-columns: repeat(3, 1fr); }
+  .condition-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .result-panel { position: sticky; bottom: 0; z-index: 100; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); margin-bottom: 0; }
   .team-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ランク・持ち物条件の2列配置 */
-.condition-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; font-size: 0.85rem; }
-.condition-grid select { padding: 6px; font-size: 0.9rem; }
+/* ポケモン検索ボックス */
+.search-input {
+  width: 100%;
+  padding: 7px 10px;
+  font-size: 0.9rem;
+  border: 2px solid #94a3b8;
+  border-radius: 4px;
+  margin-top: 4px;
+  background: #f8fafc;
+}
+.search-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background: #fff;
+}
+
+/* 選択中の相手スロット強調 ＆ 全消去ボタン */
+.slot-btn.active-slot {
+  outline: 3px solid #3b82f6;
+  outline-offset: -2px;
+}
+.clear-btn {
+  padding: 4px 8px;
+  background: #94a3b8;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 4px;
+}
+.clear-btn:hover { background: #64748b; }
 
