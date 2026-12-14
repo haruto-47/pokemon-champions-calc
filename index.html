@@ -15,7 +15,7 @@
     </nav>
   </header>
 
-  <!-- タブ1：ダメージ計算画面 -->
+  <!-- タブ1: ダメージ計算画面 -->
   <main id="calc-tab" class="tab-content active">
 
     <!-- 1. パーティ連携エリア -->
@@ -23,14 +23,14 @@
       <h2>■ パーティ連携エリア</h2>
       <div class="party-row">
         <div class="my-team-box">
-          <label><strong>自分の編成：</strong></label>
+          <label><strong>自分の編成: </strong></label>
           <select id="my-team-select" onchange="onSelectMyTeam()">
-            <option value="">-- フリー選択（全ポケモン） --</option>
+            <option value="">-- フリー選択(全ポケモン) --</option>
           </select>
         </div>
         <div class="opp-team-box">
           <div class="opp-team-header">
-            <span><strong>相手の選出（最大6体）：</strong> 枠を選んで相手を変更すると登録</span>
+            <span><strong>相手の選出(最大6体): </strong> 枠を選んで相手を変更すると登録</span>
             <div>
               <button type="button" class="small-btn" onclick="registerOppSlot()">＋ 今の相手を空き枠へ</button>
               <button type="button" class="clear-btn" onclick="clearOppSlots()">全消去</button>
@@ -42,7 +42,7 @@
       </div>
     </section>
 
-    <!-- 2. 攻撃側・防御側エリア（PCは左右2列、スマホは相手が上） -->
+    <!-- 2. 攻撃側・防御側エリア(PCは左右2列、スマホは相手が上) -->
     <div class="two-col-grid">
       
       <!-- 攻撃側エリア -->
@@ -52,14 +52,14 @@
           <span class="rem-ev-badge">残り努力値: <strong id="my-rem-ev">0</strong>/66</span>
         </div>
         <div class="form-group">
-          <label>ポケモン：</label>
-          <input type="text" id="my-pokemon-search" class="search-input" placeholder="🔍 名前で検索（例: がぶ、メガ）" oninput="filterPokemonList('my')">
+          <label>ポケモン: </label>
+          <input type="text" id="my-pokemon-search" class="search-input" placeholder="🔍 名前で検索(例: がぶ、メガ)" oninput="filterPokemonList('my')">
           <select id="my-pokemon"></select>
         </div>
         <details open class="mobile-accordion">
-          <summary>ステータス調整（実数値: <strong id="my-atk-stat">0</strong>）</summary>
+          <summary>ステータス調整(実数値: <strong id="my-atk-stat">0</strong>)</summary>
           <div class="stat-row">
-            <label>攻撃/特攻 努力値：<strong id="my-atk-ev-val">32</strong></label>
+            <label>攻撃/特攻 努力値: <strong id="my-atk-ev-val">32</strong></label>
             <div class="slider-box">
               <button type="button" class="quick-btn" onclick="setEv('my', 'atk', 0)">0</button>
               <input type="range" id="my-atk-ev" min="0" max="32" value="32">
@@ -67,7 +67,7 @@
             </div>
           </div>
                     <div class="form-group">
-            <label>性格補正：</label>
+            <label>性格補正: </label>
             <select id="my-nature">
               <option value="1">+1 (上昇 1.1倍)</option>
               <option value="0" selected>±0 (無補正 1.0倍)</option>
@@ -89,12 +89,12 @@
         </div>
 
         <div class="form-group">
-          <label>ポケモン：</label>
-          <input type="text" id="opp-pokemon-search" class="search-input" placeholder="🔍 名前で検索（例: さーふ、ルカ）" oninput="filterPokemonList('opp')">
+          <label>ポケモン: </label>
+          <input type="text" id="opp-pokemon-search" class="search-input" placeholder="🔍 名前で検索(例: さーふ、ルカ)" oninput="filterPokemonList('opp')">
           <select id="opp-pokemon"></select>
         </div>
         <div class="stat-row">
-          <label>HP 努力値：<strong id="opp-hp-ev-val">2</strong> （実数値: <strong id="opp-hp-stat">0</strong>）</label>
+          <label>HP 努力値: <strong id="opp-hp-ev-val">2</strong> (実数値: <strong id="opp-hp-stat">0</strong>)</label>
           <div class="slider-box">
             <button type="button" class="quick-btn" onclick="setEv('opp', 'hp', 0)">0</button>
             <input type="range" id="opp-hp-ev" min="0" max="32" value="2">
@@ -102,7 +102,7 @@
           </div>
         </div>
         <div class="stat-row">
-          <label>防御/特防 努力値：<strong id="opp-def-ev-val">0</strong> （実数値: <strong id="opp-def-stat">0</strong>）</label>
+          <label>防御/特防 努力値: <strong id="opp-def-ev-val">0</strong> (実数値: <strong id="opp-def-stat">0</strong>)</label>
           <div class="slider-box">
             <button type="button" class="quick-btn" onclick="setEv('opp', 'def', 0)">0</button>
             <input type="range" id="opp-def-ev" min="0" max="32" value="0">
@@ -110,7 +110,7 @@
           </div>
         </div>
                 <div class="form-group">
-          <label>防御側 性格補正：</label>
+          <label>防御側 性格補正: </label>
           <select id="opp-nature">
             <option value="1">+1 (上昇 1.1倍)</option>
             <option value="0" selected>±0 (無補正 1.0倍)</option>
@@ -127,7 +127,7 @@
       <h2>■ わざ・補正エリア</h2>
       <div class="move-top-row">
         <div class="move-select-wrap">
-          <label>使用技：</label>
+          <label>使用技: </label>
           <select id="move-select"></select>
         </div>
         <div class="move-badges">
@@ -194,12 +194,12 @@
 
       <div class="result-main-box">
         <div class="result-text-line">
-          ダメージ：<strong id="dmg-range" class="big-num">0 ～ 0</strong>
-          （割合：<span id="dmg-percent">0% ～ 0%</span>）
+          ダメージ:<strong id="dmg-range" class="big-num">0 ～ 0</strong>
+          (割合: <span id="dmg-percent">0% ～ 0%</span>)
           <span id="ko-text" class="ko-badge">【 確定数計算中 】</span>
         </div>
         <div class="hp-bar-wrap">
-          <span>残りHP：</span>
+          <span>残りHP: </span>
           <div class="hp-bar-bg"><div id="hp-bar" class="hp-bar-fill"></div></div>
           <strong id="rem-hp-text">100%</strong>
         </div>
@@ -207,13 +207,13 @@
 
       <div class="finish-row">
         <div class="affinity-group">
-          <strong>構築相性：</strong>
+          <strong>構築相性: </strong>
           <label><input type="radio" name="affinity" value="有利"> 有利</label>
           <label><input type="radio" name="affinity" value="五分" checked> 五分</label>
           <label><input type="radio" name="affinity" value="不利"> 不利</label>
         </div>
         <div class="result-btns">
-          <span class="finish-label">結果を記録：</span>
+          <span class="finish-label">結果を記録: </span>
           <button type="button" class="win-btn" onclick="recordMatch('win')">勝ち</button>
           <button type="button" class="lose-btn" onclick="recordMatch('lose')">負け</button>
           <button type="button" class="draw-btn" onclick="recordMatch('draw')">引き分け</button>
@@ -223,18 +223,18 @@
 
   </main>
 
-  <!-- タブ2：戦績管理画面 -->
+  <!-- タブ2: 戦績管理画面 -->
   <main id="record-tab" class="tab-content">
     <section class="panel">
-      <h2>■ 戦績サマリー（全体・平均時間・編成別勝率）</h2>
+      <h2>■ 戦績サマリー(全体・平均時間・編成別勝率)</h2>
       <p id="summary-text" style="font-weight:bold; margin-bottom:8px;">総対戦数: 0戦 | 0勝 0敗 0分 (勝率: 0%)</p>
       <div id="team-stats-list" class="team-stats-grid"></div>
     </section>
 
     <section class="panel">
-      <h2>■ マイ編成（自分パーティ6体）の登録</h2>
+      <h2>■ マイ編成(自分パーティ6体)の登録</h2>
       <div class="form-group">
-        <label>編成名（例：スタンパ、晴れパ）</label>
+        <label>編成名(例: スタンパ、晴れパ)</label>
         <input type="text" id="new-team-name" placeholder="編成名を入力" class="text-input">
       </div>
       <div id="team-member-selects" class="team-grid"></div>
@@ -243,7 +243,7 @@
     </section>
 
     <section class="panel">
-      <h2>■ 対戦履歴（自動記録ログ）</h2>
+      <h2>■ 対戦履歴(自動記録ログ)</h2>
       <div id="history-list"></div>
     </section>
   </main>
